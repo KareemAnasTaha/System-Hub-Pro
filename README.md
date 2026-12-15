@@ -18,15 +18,11 @@ A lightweight, single-file **Windows 11** taskbar hardware monitor, weather widg
 
 - Windows 10 / 11
 - [AutoHotkey v2.0+](https://www.autohotkey.com/)
+- **[HWiNFO](https://www.hwinfo.com/) (Recommended):** To display full hardware sensor details (such as CPU/GPU temperatures and extended stats), install and run **HWiNFO** in the background (Sensors-only mode with *Shared Memory Support* enabled).
 
 ## Quick Start
 
 1. Install **AutoHotkey v2.0**.
-2. Download [`System_Hub_Pro.ahk`](System_Hub_Pro.ahk).
-3. Double-click `System_Hub_Pro.ahk` to launch the taskbar widget and flyout.
-
-## License & Copyright
-
-Copyright © 2026 Kareem Anas Taha. All Rights Reserved.
-
-This script is provided for **personal use only**. You may download and run it on your own device, but you may not redistribute, re-upload, republish, modify for distribution, or sell this code (in whole or in part) without explicit written permission from the author.
+2. *(Optional)* Install and run **[HWiNFO](https://www.hwinfo.com/)** for full temperature and sensor readings.
+3. Download [`System_Hub_Pro.ahk`](System_Hub_Pro.ahk).
+4. Double-click `System_Hub_Pro.ahk` to launch the taskbar widget and flyout

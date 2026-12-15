@@ -4,7 +4,7 @@ A lightweight, single-file **Windows 11** taskbar hardware monitor, weather widg
 
 ## Preview
 
-[preview.png.png]
+<img src="preview.png.png" alt="System Hub Pro Preview" width="100%">
 
 ## Features
 
